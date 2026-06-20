@@ -1,0 +1,17 @@
+# System
+.venv
+.vscode
+.mlruns
+.continue
+*.db
+
+# Trash
+__pycache__
+
+# Secret
+.env
+
+# Data
+*.csv
+legacy_model
+*.pth
